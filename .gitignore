@@ -1,0 +1,22 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Local application data
+db/store.json
+db/*.tmp
+
+# Django local database (unused by planner)
+db.sqlite3
+
+# Generated exports
+out/*
+!out/.gitkeep
+
+# Environment variables
+.env
